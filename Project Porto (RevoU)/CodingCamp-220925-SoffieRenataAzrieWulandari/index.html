@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Website</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+
+    <body>
+        <header class="flex justify-between items-center px-4 py-2">
+            <div class="w-[75px] h-[75px] rounded-full bg-gray-300 overflow-hidden flex items-center justify-center">
+                <img src="img/S-.png" alt="" class="w-full h-full object-cover">
+            </div>
+                <nav>
+                    <ul class="flex items-center gap-2">
+                        <li><a class="border p-2 rounded" href="#home">Home</a></li>
+                        <li><a class="border p-2 rounded" href="#profile">Our Profile</a></li>
+                        <li><a class="border p-2 rounded" href="#portofolio">Portofolio</a></li>
+                        <li><a class="border p-2 rounded" href="#message">Message</a></li>
+                    </ul>
+                </nav>
+        </header>
+        <hr>
+
+        <main>
+            <section id="home" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+                <h1 class="text-[36px] font-bold">Welcome <span id="username"></span> to My Portofolio</h1>
+                <p class="text-[18px]">Berkreativitas Tanpa Batas</p>
+            </section>
+            <hr>
+
+            <section id="profile" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+                <h2 class="text-[30px] font-bold">Profile</h2>
+                <p class="18px text-center">Saya merupakan lulusan baru Jurusan Sistem Informatika Jaringan dan Aplikasi dengan program studi selama 4 tahun. ,<br>Memiliki pengalaman PKL di sebuah perusahaan media selama 10 bulan sebagai seorang Front-End Designer.<br>
+Memiliki keterampilan dalam membuat desain website, membuat animasi sederhana. Tertarik terhadap posisi UI/UX Designer dan juga Front-End Developer.</p>
+            </section>
+            <hr>
+
+            <section id="portofolio" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+                <h2 class="text-[30px] font-bold">Portofolio</h2>
+                <p class="text-[18px]">Ini adalah beberapa karya yang telah saya buat</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-full max-w-5xl">
+                    <img src="img/Cake - Bun.png" alt="" class="w-full h-[250px] object-cover rounded-lg shadow-md">
+                    <img src="img/Ramesan.png" alt="" class="w-full h-[250px] object-cover rounded-lg shadow-md">
+                    <img src="img/sandwich .png" alt="" class="w-full h-[250px] object-cover rounded-lg shadow-md">
+                </div>
+            </section>
+            <hr>
+
+            <section id="message" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+                <h2 class="text-[30px] font-bold">Message Us</h2>
+                <form>
+                    <div class="mb-[10px]">
+                        <label for="name" class="block mb-[5px]">Name</label>
+                        <input type="text" id="name" name="name" class="border p-[8px] rounded w-[300px]" required>
+                    </div>
+                    <div class="mb-[10px]">
+                        <label for="email" class="block mb-[5px]">Email</label>
+                        <input type="email" id="email" name="email" class="border p-[8px] rounded w-[300px]" required>
+                    </div>
+                    <div class="mb-[10px]">
+                        <label for="message" class="block mb-[5px]">Message</label>
+                        <textarea id="message" name="message" class="border p-[8px] rounded w-[300px] h-[100px]" required></textarea>
+                    </div>
+                    <button type="button" onclick="validateForm()" class="bg-blue-500 text-white p-[10px] rounded hover:bg-blue-600">
+                        Send
+                    </button>
+                </form>
+            </section>
+        </main>
+        <hr>
+
+        <footer>
+            <p class="text-center p-[20px]">© 2025 Fie's Portofolio. All rights reserved</p>
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
